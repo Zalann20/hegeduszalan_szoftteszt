@@ -1,0 +1,1 @@
+# hegeduszalan_szoftteszt
